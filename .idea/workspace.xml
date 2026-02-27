@@ -5,9 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4afcadb6-b874-4483-9183-2f1ca4fcae5c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/app/agent/editor_agent.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/agent/editor_agent.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/agent/editor_agent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/parser/news_parser.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/parser/news_parser.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
